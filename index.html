@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infografía: IA en la Evaluación de Tecnologías Sanitarias</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.2.0"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+        .kpi-card {
+            background: linear-gradient(135deg, #00876c, #63b179);
+            color: white;
+        }
+        .section-title {
+            color: #00876c;
+        }
+        .card {
+            background-color: white;
+            border-radius: 0.75rem;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            padding: 1.5rem;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+        }
+        .icon-placeholder {
+            font-size: 3rem;
+            line-height: 1;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <header class="bg-white shadow-md p-6 text-center sticky top-0 z-10">
+        <h1 class="text-3xl md:text-4xl font-bold text-[#00876c]">IA en la Evaluación de Tecnologías Sanitarias (ETS)</h1>
+        <p class="text-md md:text-lg text-gray-600 mt-2">Un Diálogo Global sobre Oportunidades, Desafíos y Colaboración</p>
+        <p class="text-sm text-gray-500 mt-1">Análisis del 47º Webinario de RedETSA y la OPS</p>
+    </header>
+
+    <main class="container mx-auto p-4 md:p-8">
+
+        <section id="momento-actual" class="my-8">
+            <h2 class="text-2xl md:text-3xl font-bold mb-6 text-center section-title">1. El Momento Actual: Un Interés Global Sin Precedentes</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-center">
+                <div class="grid grid-cols-2 gap-6 card kpi-card">
+                    <div>
+                        <div class="text-5xl font-extrabold">500+</div>
+                        <p class="mt-2 text-lg font-semibold">Inscritos</p>
+                    </div>
+                    <div>
+                        <div class="text-5xl font-extrabold">340+</div>
+                        <p class="mt-2 text-lg font-semibold">Participantes en Vivo</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3 class="text-xl font-bold mb-2">Tema Central: La IA ya está aquí</h3>
+                    <p class="text-lg">El avance de la Inteligencia Artificial está provocando una revolución en la forma en que trabajamos, investigamos y tomamos decisiones críticas en el sector salud. Ya no es una tecnología del futuro, sino una realidad presente que debemos abordar de manera proactiva y colaborativa.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="roles" class="my-12">
+            <h2 class="text-2xl md:text-3xl font-bold mb-6 text-center section-title">2. Los Dos Roles Fundamentales de la IA en la Salud</h2>
+             <p class="text-center text-lg max-w-3xl mx-auto mb-8 text-gray-600">La discusión se centró en la doble naturaleza de la IA: como un objeto de estudio para la evaluación sanitaria y como una poderosa herramienta para mejorar y acelerar esos mismos procesos de evaluación.</p>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div class="card">
+                    <div class="flex items-center mb-4">
+                        <span class="icon-placeholder text-[#e64f4b]">🔬</span>
+                        <h3 class="text-xl font-bold ml-4">A. LA IA COMO TECNOLOGÍA A SER EVALUADA</h3>
+                    </div>
+                    <p class="mb-4 text-gray-700">Nuevas herramientas diagnósticas y terapéuticas que están redefiniendo la medicina.</p>
+                    <ul class="list-disc list-inside space-y-2">
+                        <li><b>Análisis de Imagenología:</b> Software que interpreta datos escaneados para detectar enfermedades.</li>
+                        <li><b>Modelos Predictivos:</b> Algoritmos que anticipan la progresión de enfermedades o la respuesta a tratamientos.</li>
+                    </ul>
+                    <div class="mt-4 p-4 bg-red-50 border-l-4 border-red-500 text-red-800 rounded-r-lg">
+                        <h4 class="font-bold">El Gran Desafío Metodológico</h4>
+                        <p>Los evaluadores deben adaptar sus metodologías para validar "cajas negras" y asegurar su eficacia y seguridad en el mundo real.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="flex items-center mb-4">
+                        <span class="icon-placeholder text-[#fcc267]">🛠️</span>
+                        <h3 class="text-xl font-bold ml-4">B. LA IA COMO HERRAMIENTA PARA EL EVALUADOR</h3>
+                    </div>
+                    <p class="mb-4 text-gray-700">Optimizando el proceso de ETS para tomar mejores decisiones, más rápido.</p>
+                    <ul class="list-disc list-inside space-y-2">
+                        <li><b>Aumento de Eficiencia:</b> Reduce errores y aumenta la precisión en búsquedas, análisis y modelado.</li>
+                        <li><b>Liberación de Recursos:</b> Automatiza tareas para que el personal se enfoque en la estrategia y el pensamiento crítico.</li>
+                    </ul>
+                     <div class="mt-4 p-4 bg-green-50 border-l-4 border-green-500 text-green-800 rounded-r-lg">
+                        <h4 class="font-bold">Principio Rector</h4>
+                        <p>"La IA no debería estar reemplazando el juicio humano; debería ser utilizada como un apoyo."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="panelistas" class="my-12">
+            <h2 class="text-2xl md:text-3xl font-bold mb-6 text-center section-title">3. Perspectivas de los Panelistas Globales</h2>
+            <div class="space-y-8">
+                <div class="card lg:flex">
+                    <div class="lg:w-1/3">
+                        <h3 class="text-xl font-bold">Mirna Martin (OPS/PAHO)</h3>
+                        <p class="text-gray-600">Énfasis en el Uso Ético y Responsable</p>
+                    </div>
+                    <div class="mt-4 lg:mt-0 lg:w-2/3 lg:pl-6">
+                        <p class="font-semibold">Principios clave para la implementación de la IA en salud:</p>
+                        <ul class="list-disc list-inside space-y-1 mt-2 text-gray-700">
+                            <li>Centrada en las personas y basada en la ética.</li>
+                            <li>Transparente y con algoritmos comunicados claramente.</li>
+                            <li>Protección de datos y privacidad como base fundamental.</li>
+                            <li>No discriminatoria y que evite el sesgo en datos y algoritmos.</li>
+                            <li>Sujeta al control y supervisión de seres humanos.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="card lg:flex">
+                    <div class="lg:w-1/3">
+                        <h3 class="text-xl font-bold">Rebecca Owens (NICE, Reino Unido)</h3>
+                        <p class="text-gray-600">Adaptación de una Agencia Líder</p>
+                    </div>
+                    <div class="mt-4 lg:mt-0 lg:w-2/3 lg:pl-6">
+                         <p class="font-semibold">El principio fundamental de NICE es "Humano en el Ciclo": la IA debe apoyar al experto, no reemplazarlo. Han establecido una declaración de intenciones y tienen 6 proyectos piloto activos que exploran el uso de IA en modelado económico, revisiones sistemáticas y más.</p>
+                    </div>
+                </div>
+                <div class="card lg:flex">
+                    <div class="lg:w-1/3">
+                        <h3 class="text-xl font-bold">Rebecca Truman (HTAi)</h3>
+                        <p class="text-gray-600">El Pulso de la Comunidad Internacional</p>
+                    </div>
+                    <div class="mt-4 lg:mt-0 lg:w-2/3 lg:pl-6 flex flex-col md:flex-row items-center gap-4">
+                         <p class="font-semibold flex-1">Los resultados del Foro Global de HTAi mostraron una comunidad dividida pero optimista. Las mayores barreras son la confianza y la transparencia, pero hay un fuerte consenso en que la IA no puede reemplazar la deliberación humana en los comités de expertos.</p>
+                         <div class="flex-shrink-0 w-full md:w-1/3 mt-4 md:mt-0">
+                             <div class="chart-container !h-48 !max-h-56">
+                                <canvas id="htaiVoteChart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card lg:flex">
+                    <div class="lg:w-1/3">
+                        <h3 class="text-xl font-bold">Augusto Gara (RedETSA, Brasil)</h3>
+                        <p class="text-gray-600">La Realidad y el Futuro en las Américas</p>
+                    </div>
+                     <div class="mt-4 lg:mt-0 lg:w-2/3 lg:pl-6">
+                         <p class="font-semibold">Presentó el innovador proyecto "HTAI Co-Researcher", una app donde la IA actúa como un "coinvestigador" que asiste en cada paso de la ETS, siempre bajo validación humana. Destacó que las habilidades humanas como el pensamiento crítico son irremplazables.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="barreras" class="my-12">
+            <h2 class="text-2xl md:text-3xl font-bold mb-6 text-center section-title">4. Preocupaciones Clave y Barreras para la Adopción</h2>
+            <p class="text-center text-lg max-w-3xl mx-auto mb-8 text-gray-600">A pesar del optimismo, los expertos identificaron una serie de desafíos críticos que deben ser abordados para una implementación segura y ética.</p>
+            <div class="card">
+                <div class="chart-container">
+                    <canvas id="barrerasChart"></canvas>
+                </div>
+                <p class="text-center mt-4 text-gray-600">Visualización de la importancia relativa de las barreras identificadas por los expertos. La confianza y la calidad de los datos emergen como las preocupaciones más significativas.</p>
+            </div>
+        </section>
+
+        <section id="uso-real" class="my-12">
+             <h2 class="text-2xl md:text-3xl font-bold mb-6 text-center section-title">5. Uso Real de la IA en la Región (Encuesta RedETSA)</h2>
+             <p class="text-center text-lg max-w-3xl mx-auto mb-8 text-gray-600">Una encuesta a miembros de RedETSA reveló una adopción informal generalizada y una brecha importante en la gobernanza institucional.</p>
+             <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div class="card">
+                    <div class="chart-container">
+                        <canvas id="toolsUsageChart"></canvas>
+                    </div>
+                    <p class="text-center mt-4 text-gray-600">ChatGPT es la herramienta dominante, pero los profesionales están explorando diversas plataformas, a menudo pagando de su propio bolsillo.</p>
+                </div>
+                 <div class="card flex flex-col justify-center items-center">
+                    <h3 class="text-xl font-bold text-center mb-4">¿Existen Protocolos Institucionales para el Uso de IA?</h3>
+                    <div class="chart-container !h-64 !max-h-64">
+                        <canvas id="protocolsChart"></canvas>
+                    </div>
+                    <p class="text-center mt-4 text-gray-600">La abrumadora mayoría de las instituciones aún no ha establecido guías formales, destacando una necesidad urgente de gobernanza.</p>
+                 </div>
+             </div>
+        </section>
+
+        <section id="factor-humano" class="my-12">
+            <h2 class="text-2xl md:text-3xl font-bold mb-6 text-center section-title">6. El Factor Humano: Las Habilidades Insustituibles</h2>
+            <p class="text-center text-lg max-w-3xl mx-auto mb-8 text-gray-600">El consenso es claro: la IA es una herramienta, pero hay capacidades humanas que siguen siendo irremplazables y más valiosas que nunca.</p>
+            <div class="card">
+                <div class="chart-container">
+                    <canvas id="humanSkillsChart"></canvas>
+                </div>
+                <p class="text-center mt-4 text-gray-600">Un perfil de las capacidades humanas que complementan la IA, donde el juicio ético y el pensamiento crítico son fundamentales para una toma de decisiones responsable.</p>
+            </div>
+        </section>
+
+        <section id="proximos-pasos" class="my-12">
+            <h2 class="text-2xl md:text-3xl font-bold mb-6 text-center section-title">7. Temas Transversales y Próximos Pasos</h2>
+            <div class="max-w-4xl mx-auto space-y-6">
+                <div class="card">
+                    <h3 class="text-xl font-bold mb-2">Temas Clave del Debate</h3>
+                    <ul class="list-disc list-inside space-y-2 text-gray-700">
+                        <li><b>Eficiencia vs. Riesgo:</b> Equilibrar el potencial para agilizar el trabajo con los riesgos de sesgo, transparencia y seguridad de datos.</li>
+                        <li><b>El Humano como Validador Final:</b> La IA es un asistente, no un sustituto. El juicio crítico y la responsabilidad final recaen en el experto.</li>
+                        <li><b>Urgencia de Gobernanza:</b> Necesidad imperiosa de guías y marcos regulatorios claros pero flexibles.</li>
+                        <li><b>La Colaboración es Indispensable:</b> Ninguna institución puede abordar este desafío sola.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3 class="text-xl font-bold mb-2">Acciones Concretas a Futuro</h3>
+                     <ul class="list-none space-y-4 text-gray-700">
+                        <li class="flex items-start"><span class="text-green-500 mr-3 mt-1">▶</span><div><b>Grupo de Trabajo de RedETSA:</b> Continuará su labor para proponer documentos guía y herramientas para la región.</div></li>
+                        <li class="flex items-start"><span class="text-green-500 mr-3 mt-1">▶</span><div><b>Publicaciones de HTAi:</b> Lanzamiento de un white paper y una comunidad de práctica para fomentar el uso ético de la IA.</div></li>
+                        <li class="flex items-start"><span class="text-green-500 mr-3 mt-1">▶</span><div><b>Proyectos de NICE:</b> Seguirán sus investigaciones piloto para generar evidencia sobre las mejores prácticas de integración de la IA.</div></li>
+                        <li class="flex items-start"><span class="text-green-500 mr-3 mt-1">▶</span><div><b>Desarrollo del "HTAI Co-Researcher":</b> El proyecto buscará colaboradores para probar y perfeccionar la herramienta.</div></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="text-center p-6 bg-gray-800 text-white">
+        <p>Infografía generada a partir del 47º Webinario de RedETSA y la Organización Panamericana de la Salud (OPS).</p>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            Chart.register(ChartDataLabels);
+
+            const wrapLabel = (label) => {
+                if (typeof label !== 'string' || label.length <= 16) {
+                    return label;
+                }
+                const words = label.split(' ');
+                let lines = [];
+                let currentLine = '';
+                words.forEach(word => {
+                    if ((currentLine + ' ' + word).trim().length > 16) {
+                        lines.push(currentLine.trim());
+                        currentLine = word;
+                    } else {
+                        currentLine = (currentLine + ' ' + word).trim();
+                    }
+                });
+                lines.push(currentLine.trim());
+                return lines;
+            };
+
+            const tooltipTitleCallback = (tooltipItems) => {
+                const item = tooltipItems[0];
+                let label = item.chart.data.labels[item.dataIndex];
+                if (Array.isArray(label)) {
+                  return label.join(' ');
+                }
+                return label;
+            };
+            
+            const chartColors = {
+                primary: '#00876c',
+                secondary: '#63b179',
+                accent1: '#aed987',
+                accent2: '#fcc267',
+                accent3: '#f7854e',
+                accent4: '#e64f4b',
+                gray: '#cbd5e1'
+            };
+
+            new Chart(document.getElementById('barrerasChart'), {
+                type: 'bar',
+                data: {
+                    labels: ['Confianza & Transparencia', 'Calidad de Datos & Sesgos', 'Recursos & Capacitación', 'Gobernanza & Regulación', 'Ética & Responsabilidad'].map(wrapLabel),
+                    datasets: [{
+                        label: 'Nivel de Preocupación',
+                        data: [95, 90, 80, 75, 85],
+                        backgroundColor: [chartColors.accent4, chartColors.accent3, chartColors.accent2, chartColors.gray, chartColors.secondary],
+                        borderColor: 'rgba(255, 255, 255, 0.8)',
+                        borderWidth: 1
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    indexAxis: 'y',
+                    plugins: {
+                        legend: { display: false },
+                        title: { display: true, text: 'Principales Barreras para la Adopción de IA', font: { size: 16 } },
+                        tooltip: { callbacks: { title: tooltipTitleCallback } },
+                        datalabels: {
+                            anchor: 'end',
+                            align: 'start',
+                            color: '#334155',
+                            font: { weight: 'bold' }
+                        }
+                    },
+                    scales: { x: { beginAtZero: true, title: { display: true, text: 'Importancia Relativa (0-100)' } } }
+                }
+            });
+
+            new Chart(document.getElementById('htaiVoteChart'), {
+                type: 'doughnut',
+                data: {
+                    labels: ['Seguir Adelante', 'Esperar'],
+                    datasets: [{ label: 'Votación HTAi', data: [75, 25], backgroundColor: [chartColors.primary, chartColors.accent4], hoverOffset: 4 }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { position: 'bottom' },
+                        title: { display: true, text: 'Voto en el Foro HTAi', font: { size: 14 } },
+                        tooltip: { callbacks: { title: tooltipTitleCallback } },
+                        datalabels: {
+                            formatter: (value, ctx) => value + '%',
+                            color: '#fff',
+                            font: { weight: 'bold' }
+                        }
+                    }
+                }
+            });
+
+            new Chart(document.getElementById('toolsUsageChart'), {
+                type: 'bar',
+                data: {
+                    labels: ['ChatGPT', 'Gemini/Copilot', 'Otros'],
+                    datasets: [{
+                        label: 'Uso por Profesionales',
+                        data: [85, 45, 25],
+                        backgroundColor: [chartColors.primary, chartColors.secondary, chartColors.accent1],
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { display: false },
+                        title: { display: true, text: 'Herramientas de IA más Utilizadas', font: { size: 16 } },
+                        tooltip: { callbacks: { title: tooltipTitleCallback } },
+                        datalabels: {
+                            anchor: 'end',
+                            align: 'end',
+                            color: 'white',
+                            font: { weight: 'bold' },
+                             formatter: (value, ctx) => value + '%',
+                        }
+                    },
+                    scales: { y: { beginAtZero: true, title: { display: true, text: '% de Usuarios Encuestados' } } }
+                }
+            });
+
+            new Chart(document.getElementById('protocolsChart'), {
+                type: 'pie',
+                data: {
+                    labels: ['No Tienen Protocolo', 'Sí Tienen Protocolo'],
+                    datasets: [{
+                        data: [80, 20],
+                        backgroundColor: [chartColors.accent4, chartColors.primary],
+                        hoverOffset: 4
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { position: 'bottom' },
+                        tooltip: { callbacks: { title: tooltipTitleCallback } },
+                        datalabels: {
+                            formatter: (value, ctx) => value + '%',
+                            color: '#fff',
+                            font: { weight: 'bold' }
+                        }
+                    }
+                }
+            });
+
+            new Chart(document.getElementById('humanSkillsChart'), {
+                type: 'radar',
+                data: {
+                    labels: ['Pensamiento Crítico', 'Resolución de Problemas', 'Comunicación Efectiva', 'Juicio Ético', 'Decisiones Creativas'].map(wrapLabel),
+                    datasets: [{
+                        label: 'Importancia de Habilidad Humana',
+                        data: [90, 85, 80, 95, 75],
+                        fill: true,
+                        backgroundColor: 'rgba(99, 177, 121, 0.2)',
+                        borderColor: 'rgb(99, 177, 121)',
+                        pointBackgroundColor: 'rgb(99, 177, 121)',
+                        pointBorderColor: '#fff',
+                        pointHoverBackgroundColor: '#fff',
+                        pointHoverBorderColor: 'rgb(99, 177, 121)'
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { display: false },
+                        title: { display: true, text: 'Habilidades Humanas Clave en la Era de la IA', font: { size: 16 } },
+                        tooltip: { callbacks: { title: tooltipTitleCallback } },
+                        datalabels: {
+                           display: false
+                        }
+                    },
+                    scales: { r: { angleLines: { display: true }, suggestedMin: 0, suggestedMax: 100 } }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
+
